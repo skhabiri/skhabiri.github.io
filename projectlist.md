@@ -2,6 +2,12 @@
 
 Recent ML/DataScience Work
 
+### Reproducibility and Model Evaluation
+  - *Falsifying published ML claims (NeurIPS 2026 × ML Intern Repro Hackathon, Best Falsification track):*
+    - Tested four recent ML papers against their own pass/fail criteria, with Claude Code as the agent running the experiments. Wrote each rule before running, reproduced the authors' numbers with their own code, and showed that all four claims fail their criteria: a 100x GPU speedup that is about 1x against a compiled baseline, an accuracy gain that reverses on the architecture the paper states, a 26.6-point gap that falls to 9.2 with a fairly tuned baseline, and a significance claim that holds in 6 of 12 settings. [blog post](https://skhabiri.com/2026-12-11-four-ml-claims-that-did-not-hold/), Spaces: [Hawkes](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/falsify-2604.01342-hawkes), [Multi-block DC](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/falsify-2604.17560-multiblock-dc), [HRF-Res](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/falsify-2610.37906-hrf-res), [Bilevel HG-MS](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/falsify-2605.09209-bilevel-hgms), [agent traces](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/neurips26-mirendil-falsification-traces)
+  - *Classifying severely imbalanced data:*
+    - Explained why accuracy fails for rare events such as fraud, and how precision-recall curves, cost-based threshold selection, resampling, cost-sensitive learning and probability calibration fix it. [blog post](https://skhabiri.com/2026-11-21-why-99-9-percent-accuracy-can-mean-a-useless-fraud-model/)
+
 ### Natural Language Processing (NLP)
   - *Tokenization and visualization of customer reviews:*
     - Performed frequency based and w2v tokenization on review texts of “Datafiniti Amazon consumer reviews” and “Yelp coffee shop reviews” datasets separately. The tokens were statistically trimmed and visualized by Squarify library. [github](https://github.com/skhabiri/ML-NLP/tree/main/module1-text-data)
@@ -19,8 +25,8 @@ Recent ML/DataScience Work
 
 ### Feedforward Artificial Neural Networks (Perceptron)
   - *Supervised learning using artificial neural networks:*
-    - Performed hyper-parameter tuning on MNIST dataset. Achieved validation accuracy of 0.95. [github](https://github.com/skhabiri/ML-ANN)
-    - Trained a feed forward NN on Quickdraw dataset containing 100K drawing in ten classes. Applied common techniques to avoid overfitting. Achieved accuracy score of 0.82. [github](https://github.com/skhabiri/ML-ANN/blob/main/module3-Tune/ann_tune-423a.ipynb), [blog post](https://skhabiri.com/2021-01-12-Sketch-Classification-with-Neural-Networks/)
+    - Performed hyper-parameter tuning on MNIST dataset. Achieved validation accuracy of 0.95. [github](https://github.com/skhabiri/ML-ANN), [blog post](https://skhabiri.com/2021-02-02-Hyperparameter-Tuning-in-Neural-Networks/)
+    - Trained a feed forward NN on Quickdraw dataset containing 100K drawing in ten classes. Applied common techniques to avoid overfitting. Achieved accuracy score of 0.82. [github](https://github.com/skhabiri/ML-ANN/blob/main/module3-Tune/ann_tune-423a.ipynb), [blog post](https://skhabiri.com/2021-01-12-Sketch-Classification-with-Neural-Networks/), [regularization blog post](https://skhabiri.com/2021-02-12-Regularization-in-Artificial-Neural-Networks/)
 
 ### Recurrent Neural Network (RNN)
   - *Sentiment Classification:*
