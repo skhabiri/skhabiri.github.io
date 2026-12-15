@@ -135,3 +135,5 @@ Compute came from an A100 on RunPod, an M1 Pro laptop, and one H100 node on Lor 
 - Four published claims failed their own pass/fail rules: a 100x speedup that is about 1x against a proper baseline, an accuracy gain that reverses on the stated network, a 26.6-point gap that shrinks to 9.2 with a fairly tuned baseline, and a significance claim that holds in half the settings.
 - Each claim does hold somewhere, and each write-up says where.
 - Write the rule before you run, reproduce the authors' number first, and publish every run.
+
+The process used here is now packaged as a standalone tool, [paper-audit](https://github.com/skhabiri/paper-audit). Its example audits were run at reduced scale to check the workflow, so a verdict there can differ from the full audits above.
