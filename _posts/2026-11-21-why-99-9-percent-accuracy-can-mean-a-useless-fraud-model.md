@@ -3,6 +3,7 @@ layout: post
 title: "Why 99.9% Accuracy Can Mean a Useless Fraud Model"
 subtitle: Classifying severely imbalanced data for fraud detection
 tags: [Machine Learning, Fraud Detection, Imbalanced Data, Classification]
+share-img: https://skhabiri.com/assets/img/fraud_post_share.png
 comments: false
 ---
 
