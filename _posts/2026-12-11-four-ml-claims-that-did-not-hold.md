@@ -3,7 +3,6 @@ layout: post
 title: "Four Published ML Claims That Did Not Hold"
 subtitle: Testing papers against their own pass/fail rules, with an AI agent doing the runs
 tags: [Machine Learning, Reproducibility, AI Agents, Benchmarking]
-image: /assets/img/post11/post11_claimed_vs_measured.png
 comments: false
 ---
 
