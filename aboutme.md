@@ -5,6 +5,10 @@ I'm a principal engineer and architect with 9+ years in AI/ML and 11+ years of h
 
 Staff Specialist, AI Engineering and Cybersecurity at a public sector organization, 2024 to present.
 
+### Recent project
+
+[Paper-audit](https://github.com/skhabiri/paper-audit) is an open-source AI agent I built. It reads an ML or computational research paper, audits the authors' code, reruns the experiments and tests claims against a pass/fail rule written before the test. More in the [blog post](https://skhabiri.com/2026-12-15-paper-audit-testing-research-paper-claims/).
+
 ### Before that
 
 - **Wells Fargo:** led generative AI and deep learning work on document processing and fraud detection. Two patent applications filed within a year, on LLM fine-tuning and on classifying severely imbalanced data.
