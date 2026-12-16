@@ -3,7 +3,7 @@ layout: post
 title: "What Happens When You Change One Thing? Testing Four ML Results"
 subtitle: Reproducing each result with the authors' code, then running it again with one change
 tags: [Machine Learning, Reproducibility, AI Agents, Benchmarking]
-share-img: https://skhabiri.com/assets/img/post11/post11_what_results_depend_on.png
+share-img: https://skhabiri.com/assets/img/post11/post11_share.png
 hide-from-home: true
 comments: false
 ---
