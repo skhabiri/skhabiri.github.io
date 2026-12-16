@@ -3,7 +3,7 @@ layout: post
 title: "Paper-audit: Testing the Claims in ML and Computational Research Papers"
 subtitle: An open-source tool that has an AI agent read a paper, audit its code, rerun the experiments and test its claims
 tags: [Machine Learning, Reproducibility, AI Agents, Open Source]
-share-img: /assets/img/post12_paper_audit_share.png
+share-img: https://skhabiri.com/assets/img/post12_paper_audit_share.png
 comments: false
 ---
 
